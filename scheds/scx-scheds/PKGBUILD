@@ -2,14 +2,14 @@
 # Maintainer: Piotr Górski <lucjan.lucjanov@gmail.com>
 # Contributor: Tejun Heo <tj@kernel.org>
 
-# Available profiles: “release”, “release-tiny”, “release-fast“
+# Available profiles: “release”, “release-tiny”, “release-fast“, "release-dist"
 # See: https://github.com/sched-ext/scx/blob/main/Cargo.toml
-_mode=release
+_mode=release-dist
 
 pkgname=scx-scheds
 _gitname=scx
 pkgver=1.1.5
-pkgrel=2
+pkgrel=3
 pkgdesc='sched_ext schedulers and tools'
 url='https://github.com/sched-ext/scx'
 arch=('x86_64')
@@ -44,6 +44,9 @@ validpgpkeys=(
 
 _backports=(
 bb91c83b0e4be49961ffe970a0874f18ff21cecb # scheds: Refresh Rust BPF lockfiles for 1.1.5
+1e52ba1d9d958207ae2e12fc2e47dc27fbfa4036 # docs: Correct the release-tiny and release-fast profile descriptions
+13d5c3e8b97020c5407d7ecd96abdbe624aa0a77 # Cargo: Add a release-dist profile for distribution packages
+ba9e595d6046da59f0c54daf8f42156e7557f605 # docs: Say that workspace profiles are not published to crates.io
 )
 
 _reverts=(
